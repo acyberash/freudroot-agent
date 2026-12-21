@@ -38,7 +38,7 @@ humano.
 ## 🗂️ Estrutura do repositório
 
 ```
-dio-agent/
+Freud-Root-Agent/
 ├── README.md                Este guia
 ├── AGENTS.md                Definição do agente (lida pelo harness)
 ├── CLAUDE.md                Atalho para o Claude Code
