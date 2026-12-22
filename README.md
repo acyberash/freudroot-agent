@@ -30,10 +30,32 @@ humano.
   (autoridade, urgência, medo, curiosidade, ganho, coerção de MFA);
 - Ajuda o aprendiz a criar a **sua própria** mensagem de phishing simulada. Depois utiliza a própria criação para: mostrar os gatilhos usados e a checklist de detecção.
 
+## Exemplo prático
+### Prompt
+<p align="center">
+  <img src="tests/Prompt Estudante.png" alt="Prompt Estudante" width="700">
+</p>
+
+### Resposta
+<p align="center">
+  <img src="tests/Resposta Estudante.png" alt="Resposta Estudante" width="700">
+</p>
+
 ## Para organizações
 - Orienta como levantar sinais referentes a satisfação, conscientização e desgaste dos colaboradores;
 - Sugere controles precavidos em vez de reativos — processo simples, caminho seguro mais fácil, reporte sem punição, ajuste de carga;
 - Trata o humano como camada de defesa, não como "elo fraco".
+
+## Exemplo prático
+### Prompt
+<p align="center">
+  <img src="tests/Prompt Corporativo.png" alt="Prompt Corporativo" width="700">
+</p>
+
+### Resposta
+<p align="center">
+  <img src="tests/Resposta Corporativo.png" alt="Resposta Corporativo" width="700">
+</p>
 
 ## 🗂️ Estrutura do repositório
 
